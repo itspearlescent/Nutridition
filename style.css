@@ -1,0 +1,23 @@
+#title{
+    color: mediumseagreen;
+    text-align: left;
+    margin-top: auto;
+}
+
+#question{
+    color: forestgreen;
+    text-align: center;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-container input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid mediumseagreen;
+}
